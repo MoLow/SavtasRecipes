@@ -12,15 +12,15 @@
     "he": "קיפרל וניל (עוגיות לבנות)"
   },
   "description": {
-    "en": "Traditional Austrian crescent-shaped butter cookies rolled in powdered sugar while still hot. Recipe from Irene.",
-    "he": "עוגיות חמאה אוסטריות מסורתיות בצורת סהרון, מגולגלות באבקת סוכר כשהן עדיין חמות. מתכון מאירן."
+    "en": "Traditional Austrian crescent-shaped butter cookies rolled in powdered sugar while still hot. Recipe from Irene Brenner, a neighbor from Tibbet Towers in the Bronx.",
+    "he": "עוגיות חמאה אוסטריות מסורתיות בצורת סהרון, מגולגלות באבקת סוכר כשהן עדיין חמות. מתכון מאירין ברנר, שכנה מטיבט טאוורס בברונקס."
   },
   "ingredients": [
     {
-      "en": "1¾ cup (420ml) sifted flour",
-      "he": "1¾ כוס (420 מ\"ל) קמח מנופה",
+      "en": "1¼ cup (300ml) sifted flour",
+      "he": "1¼ כוס (300 מ\"ל) קמח מנופה",
       "item": "sifted flour",
-      "amount": 1.75,
+      "amount": 1.25,
       "unit": "cup"
     },
     {
@@ -98,7 +98,7 @@
     }
   ],
   "illustration": "illustrations/565d81da-b288-48aa-806c-cd881c11038a.webp",
-  "ocrRawText": "Vanilla Kipferls (white Cookies) [Irene]\n1¾ cup sifted Flour                Powdered sugar.\n½ cup butter\n⅓ cup ground nuts\n4½ Tablespoon sugar\n1 Teaspoon Vanilla\n        Make dough into a log - about 1\" in diameter - Refrigerate\nin wax paper for 3 to 4 hrs.    Cut ¼\" pieces and bake\non Greased pan. When done and still hot, roll in\nPowdered sugar.",
+  "ocrRawText": "Vanilla Kipferls (white Cookies) [Irene]\n1¼ cup sifted Flour                Powdered sugar.\n½ cup butter\n⅓ cup ground nuts\n4½ Tablespoon sugar\n1 Teaspoon Vanilla\n        Make dough into a log - about 1\" in diameter - Refrigerate\nin wax paper for 3 to 4 hrs.    Cut ¼\" pieces and bake\non Greased pan. When done and still hot, roll in\nPowdered sugar.",
   "selectedModel": "claude",
   "rankingReason": "Result B is superior in several key ways: (1) It includes powdered sugar as an explicit ingredient while A omits it, which is critical since the recipe calls for rolling cookies in it; (2) The instructions are better formatted with numbered steps and more natural phrasing ('3 to 4 hours' vs '3 hrs'); (3) The OCR raw text is more plausible, showing 'Powdered sugar' appearing at the end of the ingredient list as it would in handwriting; (4) The description adds contextual value by identifying kipferls as Austrian crescent-shaped cookies and mentioning Irene as the source; (5) The tags are more comprehensive and culturally informative (Ashkenazi, Austrian, dairy); (6) The instruction in A says cut '¾\" pieces' while B correctly identifies '¼\" pieces' based on the OCR text which shows this dimension. Result A has superior capitalization consistency (NUTS, Tablespoon) but this is outweighed by B's functional completeness and recipe accuracy."
 }
