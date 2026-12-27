@@ -12,8 +12,8 @@
     "he": "קדרת בטטה"
   },
   "description": {
-    "en": "A sweet potato casserole with apricot preserves and prunes, based on a handwritten shopping list. Some items were difficult to read due to cursive handwriting and the image being rotated.",
-    "he": "קדרת בטטה עם ריבת משמש ושזיפים מיובשים, מבוססת על רשימת קניות בכתב יד. חלק מהפריטים היו קשים לקריאה בגלל כתב יד רהוט והתמונה המסובבת."
+    "en": "A sweet potato casserole with carrots, apples and prunes, topped with brown sugar. Written on a printed \"Shopping List\" notepad page.",
+    "he": "קדרת בטטה עם גזר, תפוחים ושזיפים מיובשים, עם סוכר חום. נכתב על דף בלוק \"רשימת קניות\" מודפס."
   },
   "ingredients": [
     {
@@ -24,57 +24,60 @@
       "unit": "piece"
     },
     {
-      "en": "3 1/2 cups (840ml) potato",
-      "he": "3.5 כוסות (840 מ\"ל) תפוח אדמה",
-      "item": "potato",
-      "amount": 3.5,
+      "en": "3/4 carrots",
+      "he": "3/4 גזרים",
+      "item": "carrots",
+      "amount": 0.75
+    },
+    {
+      "en": "Salt and pepper",
+      "he": "מלח ופלפל",
+      "item": "salt and pepper"
+    },
+    {
+      "en": "3 tsp (15ml) oil",
+      "he": "3 כפיות (15 מ\"ל) שמן",
+      "item": "oil",
+      "amount": 3,
+      "unit": "teaspoon"
+    },
+    {
+      "en": "1 cup (240ml) water",
+      "he": "1 כוס (240 מ\"ל) מים",
+      "item": "water",
+      "amount": 1,
       "unit": "cup"
     },
     {
-      "en": "1 bag pepper",
-      "he": "1 שקית פלפל",
-      "item": "pepper",
-      "amount": 1,
-      "unit": "bag"
+      "en": "Apples",
+      "he": "תפוחים",
+      "item": "apples"
     },
     {
-      "en": "3 tbs (45ml) pepper",
-      "he": "3 כפות (45 מ\"ל) פלפל",
-      "item": "pepper",
-      "amount": 3,
-      "unit": "tablespoon"
+      "en": "Prunes",
+      "he": "שזיפים מיובשים",
+      "item": "prunes"
     },
     {
-      "en": "Apricot preserves",
-      "he": "ריבת משמש",
-      "item": "apricot preserves"
-    },
-    {
-      "en": "Peppers and prunes",
-      "he": "פלפלים ושזיפים מיובשים",
-      "item": "peppers and prunes"
-    },
-    {
-      "en": "1/2 pt (235ml) of bake cheese",
-      "he": "1/2 פיינט (235 מ\"ל) גבינה לאפייה",
-      "item": "bake cheese",
+      "en": "1/2 cup (100g) brown sugar",
+      "he": "1/2 כוס (100 גרם) סוכר חום",
+      "item": "brown sugar",
       "amount": 0.5,
-      "unit": "pint"
-    },
-    {
-      "en": "1/2 bag frozen sugar",
-      "he": "1/2 שקית סוכר קפוא",
-      "item": "frozen sugar",
-      "amount": 0.5,
-      "unit": "bag"
+      "unit": "cup"
     }
   ],
   "instructions": {
     "en": [
-      "This image contains a shopping list rather than step-by-step instructions. Presumably, prepare a sweet potato casserole by combining the listed ingredients."
+      "Put the sweet potatoes, carrots, salt, pepper, oil and water in a casserole.",
+      "Add the apples and prunes.",
+      "Bake in a 2 1/2 quart baking dish (handwriting unclear).",
+      "Sprinkle with 1/2 cup brown sugar."
     ],
     "he": [
-      "התמונה מכילה רשימת קניות ולא הוראות הכנה מפורטות. ככל הנראה, יש להכין קדרת בטטה על ידי שילוב המרכיבים הרשומים."
+      "מניחים בקדרה את הבטטות, הגזר, המלח, הפלפל, השמן והמים.",
+      "מוסיפים את התפוחים והשזיפים המיובשים.",
+      "אופים בתבנית אפייה בנפח 2.5 קוורט (כתב היד לא ברור).",
+      "מפזרים 1/2 כוס סוכר חום."
     ]
   },
   "tags": [
@@ -96,7 +99,7 @@
     }
   ],
   "illustration": "illustrations/5a36b4b9-68ac-4078-a7c2-d9fd87ba3a90.webp",
-  "ocrRawText": "Levi's sweet potato casserole\nShopping List\n4 sweet potatoes\n3 1/2 cups potato\n1 bag pep\n3 tbs pep\n1 cup + casserole\nApricot preserves\nPeppers + prunes\n1/2 pt of bake cheese\n1/2 frozen sugars",
+  "ocrRawText": "Sweet Potato Casserole\nShopping List\n4 sweet potatoes\n3/4 carrots\nSalt + pep\n3 tsp oil\n1 cup H2O\nput in casserole\napples, prunes\n2 1/2 qt bake dish\n1/2 c brown sugar",
   "selectedModel": "claude",
-  "rankingReason": "Claude selected (only valid result). Gemini result failed validation: instructions.en: Array must contain at least 1 element(s); instructions.he: Array must contain at least 1 element(s)"
+  "rankingReason": "Manually corrected per issue #164 after rotating the scan 180 degrees."
 }
